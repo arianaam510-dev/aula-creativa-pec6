@@ -1,49 +1,70 @@
 # AGENTS.md — Agentes de IA del proyecto
 
-## Proyecto
+## 1. Contexto y objetivo
 
-Aula Creativa es una plataforma educativa de artes plásticas para niños de 6 a 12 años y sus familias. La primera versión de su diseño y código se generó íntegramente con Google Stitch. La web forma parte de la PEC 6 y es independiente de GOLDEN, el proyecto manual.
+Aula Creativa es un prototipo web educativo de artes plásticas dirigido a niños de 6 a 12 años y sus familias. Forma parte de la PEC 6 y se ha desarrollado con apoyo de herramientas de inteligencia artificial y revisión humana.
 
-La exportación contiene seis pantallas: catálogo, detalle del curso, sobre nosotros, contacto, Mi Aula Virtual y carrito. La guía de diseño de alta fidelidad es `identidad-visual/DESIGN.md` (Aula Creativa Identity). La referencia visual principal son las pantallas definitivas de Stitch: mantienen Poppins y los colores de la exportación. Consultar el diseño de Figma enlazado en README.md para revisar la referencia visual.
+La propuesta inicial de diseño y código se generó con Google Stitch. Después se adaptó a HTML5, CSS3 y JavaScript nativo, priorizando la coherencia visual, la organización del código y la facilidad de edición.
 
-## Stack y restricciones
+El proyecto incluye seis páginas: Mi Aula Virtual (`index.html`), catálogo de cursos (`cursos.html`), detalle del curso (`detalle-curso.html`), sobre nosotros (`nosotros.html`), contacto (`contacto.html`) y carrito (`carrito.html`).
 
-- Solo frontend: HTML5, CSS3 (Sass opcional) y JavaScript nativo.
-- Prohibido: backend, CMS, frameworks (incluido Tailwind CSS) y librerías externas.
-- Archivos de código y carpetas en kebab-case, minúsculas, sin espacios ni acentos. Los documentos de trabajo mantienen sus nombres establecidos.
-- Clases CSS coherentes, por ejemplo BEM; variables CSS para colores y tipografías.
-- JavaScript en archivos externos cargados con `defer`; sin atributos `onclick`.
-- Sin estilos en línea. Utilizar hojas de estilo propias.
-- Utilizar datos ficticios; no solicitar datos reales de menores ni procesar pagos reales.
+Las capturas iniciales se conservan en `alta_fidelidad/` y la guía de identidad original en `identidad-visual/DESIGN.md`. El diseño de Figma está enlazado en `README.md`. La versión revisada utiliza Poppins y mantiene la identidad cromática de Aula Creativa, con los ajustes visuales aprobados durante el desarrollo.
 
-## Herramientas y roles
+## 2. Herramientas de IA utilizadas y responsabilidades
 
-| Agente / rol | Responsabilidad | Reglas |
+| Herramienta | Rol | Participación en el proyecto |
 | --- | --- | --- |
-| Google Stitch — Diseño y generación inicial | Generó las interfaces, el código HTML y la guía de diseño. | Conservar la exportación como referencia; revisar sus dependencias y código. |
-| GitHub Copilot Chat — Desarrollo | Adapta el código en VS Code a CSS y JavaScript nativos. | Trabaja en ramas de IA y conserva el diseño. |
-| ChatGPT — Documentación y revisión | Organiza los documentos y realiza correcciones puntuales. | Distinguir hallazgos de correcciones realizadas; no inventar resultados. |
-| Maquetador — Rol de apoyo | Adaptar el código a HTML semántico y CSS propio. | Preservar el diseño aprobado y evitar frameworks. |
-| Interacción — Rol de apoyo | Revisar o implementar las interacciones previstas. | JavaScript nativo, accesible y comprensible. |
-| Revisor de accesibilidad y código — Rol de apoyo | Comprobar semántica, contraste, teclado, enlaces y validación. | Seguir SKILLS.md y reportar las comprobaciones realizadas. |
+| Google Stitch | Diseño y generación inicial | Generación de las seis interfaces, código HTML inicial y guía de identidad visual. |
+| GitHub Copilot Chat | Análisis y asistencia al desarrollo | Análisis de archivos, dependencias y estructura del proyecto en Visual Studio Code; propuesta y adaptación inicial del frontend. |
+| ChatGPT | Desarrollo, revisión y documentación | Simplificación del HTML, CSS y JavaScript; asistencia en las interacciones, correcciones visuales y funcionales, generación de recursos gráficos y elaboración de la documentación. |
+| Alumna | Dirección de arte y supervisión humana | Selección y aprobación de propuestas visuales, edición de archivos, corrección de errores de validación, pruebas en navegador y publicación del proyecto. |
 
-Los roles de apoyo son instrucciones para futuras intervenciones de IA, no asistentes independientes ya configurados ni tareas terminadas.
+## 3. Roles de apoyo para futuras intervenciones
 
-## Reglas para la IA
+- **Diseño y maquetación:** mantener la identidad visual, la jerarquía tipográfica y la coherencia de los componentes; utilizar HTML semántico y CSS propio.
+- **Interacción:** revisar las funcionalidades existentes mediante JavaScript nativo, con especial atención a su claridad y accesibilidad.
+- **Calidad y accesibilidad:** comprobar la semántica HTML, los enlaces, la navegación por teclado, el contraste y la adaptación responsive siguiendo `SKILLS.md`.
+- **Documentación:** registrar cambios, decisiones y comprobaciones reales en `README.md` y `PLAN.md`.
 
-- Leer README.md, PLAN.md, SKILLS.md y GIT.md antes de modificar el proyecto.
-- Revisar primero los archivos existentes; no regenerar toda la web si basta una corrección puntual.
-- No inventar páginas, componentes ni funcionalidades ajenas al alcance definido en PLAN.md.
-- Mantener Mi Aula Virtual (`index.html`) como entrada y las seis páginas existentes.
-- Preservar la estructura y el estilo del diseño revisado; explicar cualquier cambio visual necesario.
-- Proponer cambios pequeños y explicar los archivos modificados.
-- Si Tailwind sigue presente, sustituirlo por CSS propio y eliminar su CDN y configuración.
-- Revisar enlaces provisionales y dependencias externas.
-- Trabajar en ramas `ia/` según GIT.md; nunca directamente sobre `main`.
-- No afirmar que se han realizado pruebas si no se han ejecutado.
-- Registrar prompts y cambios reales en README.md y actualizar PLAN.md tras verificar los resultados.
-- El alumno revisa, comprende y aprueba el código antes de integrarlo.
+Estos roles son instrucciones para orientar futuras intervenciones de IA. No representan agentes autónomos adicionales ni pruebas ya ejecutadas.
 
-## Versión simplificada
+## 4. Tecnologías y restricciones
 
-Las páginas activas usan componentes CSS compartidos y hojas de estilos por página, sin compatibilidad de Tailwind. Los contenidos se mantienen en HTML estático para que puedan editarse directamente. No regenerar adornos ni aumentar innecesariamente el código. Conservar las capturas originales de Stitch como referencia y documentar cualquier cambio visual.
+- HTML5 semántico, CSS3 propio y JavaScript nativo.
+- Proyecto estático, sin backend, CMS, frameworks ni librerías externas de ejecución.
+- No reintroducir Tailwind CSS ni su CDN.
+- Mantener las hojas de estilo compartidas y específicas de cada página, con variables CSS y clases descriptivas y reutilizables.
+- Mantener JavaScript en archivos externos, cargados con `defer` cuando corresponda. Evitar manejadores de eventos y estilos en línea.
+- Utilizar nombres de archivos nuevos claros y en minúsculas, preferentemente en kebab-case. Conservar los nombres existentes y los documentos Markdown establecidos cuando su cambio no sea necesario.
+- Mantener los recursos gráficos, fuentes y vídeo en sus carpetas correspondientes. No modificar rutas sin comprobar las referencias.
+- Utilizar únicamente datos ficticios en las demostraciones. No recopilar información real de menores, credenciales ni datos bancarios, ni realizar pagos reales.
+
+## 5. Instrucciones de trabajo para la IA
+
+1. Leer `README.md`, `PLAN.md`, `SKILLS.md` y `GIT.md` antes de intervenir.
+2. Analizar los archivos existentes y definir el alcance del cambio antes de editar.
+3. Mantener las seis páginas y `index.html` como entrada principal.
+4. Respetar el diseño revisado y evitar regenerar toda la web cuando basta una corrección puntual.
+5. Priorizar código sencillo, legible y fácil de modificar por la alumna. Mantener los contenidos editables en HTML.
+6. No añadir funcionalidades, dependencias ni páginas ajenas al alcance sin autorización.
+7. Revisar rutas relativas, recursos locales, navegación y comportamiento responsive cuando un cambio pueda afectar a estos elementos.
+8. Trabajar en una rama `ia/` para las futuras modificaciones asistidas por IA, siguiendo `GIT.md`. Integrar en `main` únicamente los cambios revisados y aprobados.
+9. Explicar qué archivos se modificaron, por qué y qué comprobaciones se realizaron. No presentar propuestas o pruebas pendientes como resultados verificados.
+10. Actualizar la documentación y registrar los cambios reales mediante commits descriptivos.
+
+## 6. Supervisión humana y calidad
+
+La alumna conserva el control creativo y técnico del proyecto. Las propuestas generadas por IA se seleccionan, adaptan y revisan antes de incorporarlas al resultado final.
+
+Durante el desarrollo se realizaron correcciones de estructura HTML, alineación, espaciado, recursos gráficos e interacciones. Se utilizaron los validadores HTML y CSS, Live Server y pruebas básicas de navegación mediante teclado y adaptación responsive.
+
+La comprobación completa de contraste AA y una auditoría integral de accesibilidad no se consideran finalizadas. Las limitaciones y tareas pendientes deben mantenerse visibles en `PLAN.md`.
+
+## 7. Estado del proyecto
+
+La versión estable está publicada en GitHub Pages desde la rama `main`. Se conserva la rama `ia/adaptacion-frontend` como parte de la estrategia de trabajo con IA. El historial Git actual parte de la versión revisada; no se recuperó el historial anterior de las exportaciones ZIP.
+
+- [Repositorio de GitHub](https://github.com/arianaam510-dev/aula-creativa-pec6)
+- [Web publicada](https://arianaam510-dev.github.io/aula-creativa-pec6/)
+
+Cualquier intervención posterior debe preservar el funcionamiento de la versión publicada y limitarse a cambios justificados, revisados y documentados.

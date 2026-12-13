@@ -2,83 +2,79 @@
 
 Aula Creativa · PEC 6
 
-El diseño y código inicial se generaron íntegramente con Google Stitch antes de redactar esta estrategia. Se propone conservar esa exportación y separar las intervenciones posteriores de IA y las correcciones manuales. La rama `ia/adaptacion-frontend` se creó durante la adaptación con Copilot. Esta actualización debe incorporarse a la misma rama existente, sin reinicializar Git ni fusionar con main antes de la revisión. Los demás nombres de rama son ejemplos.
+## Objetivo
 
-## Ramas principales
+Utilizar Git para controlar las versiones del proyecto, identificar las aportaciones de la IA y las correcciones manuales, y mantener una versión estable publicada en GitHub Pages.
 
-- `main` — versión estable destinada a GitHub Pages. No trabajar directamente en ella.
-- `manual` o `manual/<tarea>` — cambios realizados por el alumno sin generación de código con IA.
+## Estado del repositorio
 
-## Ramas exclusivas para la IA
+- `main`: versión estable y publicada en GitHub Pages.
+- `ia/adaptacion-frontend`: rama de trabajo asistido por IA, conservada en GitHub.
+- Repositorio: [Aula Creativa](https://github.com/arianaam510-dev/aula-creativa-pec6).
+- Web publicada: [GitHub Pages](https://arianaam510-dev.github.io/aula-creativa-pec6/).
 
-Una rama por tarea o componente, con prefijo `ia/` y nombre descriptivo. Ejemplos adaptados al proyecto:
+El repositorio Git se inicializó nuevamente a partir de la versión revisada del proyecto, ya que las exportaciones ZIP no conservaron el historial anterior. Por tanto, los commits disponibles documentan esta etapa del trabajo, no todas las intervenciones iniciales de IA.
 
-- `ia/importacion-stitch` — incorporar la exportación original si aún no está versionada.
-- `ia/adaptacion-css` — sustituir Tailwind por CSS propio si procede.
-- `ia/navegacion` — conectar páginas y resolver enlaces provisionales.
-- `ia/interaccion-contacto` — revisar o adaptar el selector de perfil y formulario.
-- `ia/accesibilidad` — aplicar las comprobaciones de SKILLS.md.
-- `ia/responsive` — ajustes de maquetación.
-- `ia/documentacion` — incorporar los documentos redactados con apoyo de IA.
+La rama de IA se creó a partir de esa versión revisada. Se registró una actualización de la estrategia de ramas y se integró en `main`. Posteriormente se organizaron las referencias visuales, se actualizó la documentación y se publicó el proyecto. Ambas ramas están disponibles en GitHub.
 
-Solo se crearán las ramas necesarias para los cambios reales.
+## Estrategia para nuevas tareas
+
+- Partir de `main`, manteniendo una versión estable.
+- Crear una rama `ia/` por cada nueva tarea asistida por IA.
+- Para cambios exclusivamente manuales, se puede utilizar `manual/` seguido de una descripción de la tarea.
+- Revisar y probar el código antes de fusionar las ramas.
+
+Ejemplos de ramas para futuras intervenciones:
+
+- `ia/accesibilidad`
+- `ia/responsive`
+- `ia/documentacion`
+- `manual/correcciones-html`
+
+Estos nombres son ejemplos, no ramas que necesariamente se hayan creado.
 
 ## Flujo de trabajo
 
-Si no existe un repositorio, inicializarlo con `main` y crear un commit base (por ejemplo, `.gitignore`). Configurar el repositorio remoto antes de ejecutar comandos de sincronización. Si ya existe un historial, conservarlo.
-
-1. Partir de la versión estable y crear una rama específica.
+1. Actualizar la rama principal y crear una rama específica.
 
    ```bash
    git checkout main
-   git checkout -b ia/adaptacion-css
+   git pull origin main
+   git checkout -b ia/accesibilidad
    ```
 
-2. Generar o modificar el código con IA en esa rama. Revisar `git status` y registrar los cambios correspondientes.
+2. Aplicar los cambios con IA. Revisar los archivos modificados con `git status` y `git diff`.
+3. Registrar las aportaciones de IA y, cuando corresponda, las correcciones manuales en commits diferenciados.
+4. Revisar la checklist de SKILLS.md, comprobar el funcionamiento y actualizar PLAN.md y README.md.
+5. Publicar la rama e integrar los cambios revisados.
 
    ```bash
-   git add <archivos-modificados>
-   git commit -m "ia: adapta los estilos de Stitch"
-   ```
-
-   Sustituir `<archivos-modificados>` por las rutas reales de los archivos.
-
-3. Revisar según SKILLS.md. Si se realizan correcciones a mano en esa misma rama, registrarlas en un commit separado.
-
-   ```bash
-   git add <archivos-corregidos>
-   git commit -m "manual: corrige la maquetacion"
-   ```
-
-4. Comprobar funcionamiento, accesibilidad y responsive. Actualizar PLAN.md y README.md con el trabajo real antes de integrar.
-5. Publicar la rama y fusionarla cuando se haya revisado.
-
-   ```bash
-   git push -u origin ia/adaptacion-css
+   git push -u origin ia/accesibilidad
    git checkout main
-   git merge --no-ff ia/adaptacion-css
+   git merge --no-ff ia/accesibilidad
    git push origin main
    ```
 
-   Los comandos de publicación requieren un remoto `origin` configurado. Si el repositorio es compartido, actualizar `main` antes de crear o fusionar la rama y resolver los conflictos si aparecen.
+Estos comandos son un ejemplo del flujo recomendado para próximas tareas. No es necesario ejecutarlos para recrear el historial anterior.
 
 ## Mensajes de commit
 
-- `ia: importa la exportación de Google Stitch`
-- `ia: adapta el catálogo a CSS propio`
-- `manual: corrige los enlaces de navegación`
-- `manual: ajusta el contraste de los botones`
-- `docs: actualiza PLAN.md`
-- `docs: registra la comparación con GOLDEN`
+Los mensajes deben ser breves, descriptivos y reflejar cambios reales. Se recomienda distinguir el origen cuando proceda.
 
-Son ejemplos de mensajes, no un historial de acciones realizadas.
+- `ia: adapta los estilos del catálogo`
+- `manual: corrige las etiquetas HTML`
+- `docs: actualiza la documentación de Aula Creativa`
+
+Son ejemplos de nomenclatura, no un listado de commits realizados.
+
+## Archivos y publicación
+
+- Mantener `.gitignore` para excluir archivos temporales y recursos que no deban versionarse.
+- No subir credenciales, datos personales ni dependencias innecesarias.
+- Mantener los seis HTML, CSS, JavaScript y recursos locales necesarios para la web.
+- Conservar las referencias originales de Stitch en las carpetas `identidad-visual/` y `alta_fidelidad/`.
+- GitHub Pages publica desde `main`, en la raíz del repositorio (`/`).
 
 ## Normas
 
-- Conservar la trazabilidad del código original y de las correcciones.
-- No fabricar commits históricos para simular un flujo que no se utilizó.
-- No fusionar código sin revisar.
-- Realizar commits frecuentes, pequeños y descriptivos.
-- Mantener independiente el repositorio del proyecto manual.
-- Publicar únicamente la versión estable y comprobada.
-El repositorio Git se inicializó nuevamente a partir de la versión revisada del proyecto, ya que las exportaciones ZIP no conservaron el historial anterior.
+No fabricar commits históricos ni atribuir a la autora cambios realizados por IA. Conservar la documentación de las pruebas, las decisiones y las correcciones efectivamente realizadas. No integrar código sin revisar. Mantener el proyecto independiente y publicar únicamente versiones revisadas.
