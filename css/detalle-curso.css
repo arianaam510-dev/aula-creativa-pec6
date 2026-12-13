@@ -1,0 +1,106 @@
+/* Detalle del curso: información, compra, materiales y lecciones */
+.detalle-layout { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+.detalle-layout .rejilla { margin-top: 0; }
+.detalle-layout .docente img {
+  width: 68px;
+  height: 68px;
+}
+.compra {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.compra img {
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+  border-radius: 16px;
+}
+.compra .precio { font-size: 2.25rem; }
+.compra del {
+  color: var(--gris);
+  font-size: 1rem;
+  font-weight: 400;
+}
+.material {
+  background: #F3F4FC;
+  text-align: center;
+  box-shadow: none;
+  padding: 16px;
+}
+.material p { font-size: .8rem; }
+.lecciones {
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 12px;
+}
+.lecciones li {
+  display: grid;
+  grid-template-columns: 42px minmax(0,1fr) auto auto;
+  align-items: center;
+  gap: 12px;
+  background: #F5F6FC;
+  border: 1px solid var(--borde);
+  padding: 14px;
+  border-radius: 14px;
+}
+.lecciones h3 {
+  margin: 0;
+  font-size: .95rem;
+}
+.lecciones p, .duracion { font-size: .8rem; }
+.numero {
+  display: grid;
+  place-items: center;
+  background: #E8EDFF;
+  color: var(--azul);
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  font-weight: 700;
+}
+.presentacion-docente {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,2fr);
+  gap: 24px;
+  align-items: center;
+}
+.presentacion-docente img {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+.presentacion-docente blockquote {
+  margin: 16px 0;
+  color: var(--gris);
+  font-style: italic;
+}
+.estrellas {
+  color: #966300;
+  letter-spacing: 3px;
+}
+@media (max-width: 760px) {
+  .detalle-layout, .presentacion-docente { grid-template-columns: 1fr; }
+  .lecciones li { grid-template-columns: 36px minmax(0,1fr); }
+  .lecciones .duracion { grid-column: 2; }
+  .lecciones li > .boton { grid-column: 2; justify-self: start; }
+  .lecciones li > .icono { grid-column: 2; justify-self: start; }
+}
+
+/* Clase de muestra */
+.dialogo-clase {
+  width: min(760px, calc(100% - 32px));
+  max-height: 85dvh;
+  overflow: auto;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: clamp(16px, 3vw, 28px);
+  color: var(--oscuro);
+  background: white;
+}
+.dialogo-clase::backdrop { background: #1E1B4B80; }
+.dialogo-clase > * + * { margin-top: 12px; }
+.dialogo-clase video { width: 100%; aspect-ratio: 16/9; background: #F0EFF7; border-radius: 14px; }
+.dialogo-clase details { font-size: .85rem; }

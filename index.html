@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Aula Virtual | Aula Creativa</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/aula.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/aula.js" defer></script>
+  </head>
+  <body>
+    <!-- Navegación -->
+    <header class="cabecera">
+      <div class="contenedor barra">
+        <a class="marca" href="index.html"><img src="img/logo-aula.webp" alt="Aula Creativa" width="900" height="225"></a>
+        <button class="menu-movil" type="button" aria-label="Abrir navegación" aria-expanded="false" aria-controls="navegacion"><span class="icono" aria-hidden="true">menu</span></button>
+        <nav id="navegacion" aria-label="Navegación principal">
+          <a href="index.html" aria-current="page">Inicio</a>
+          <a href="cursos.html">Cursos</a>
+          <a href="nosotros.html">Sobre nosotros</a>
+          <a href="contacto.html">Contacto</a>
+          <a class="familias-movil" href="index.html#zona-familias">Zona Familias</a>
+        </nav>
+        <div class="acciones-cabecera">
+          <a class="carrito-icono" href="carrito.html" aria-label="Carrito de compras"><span class="icono" aria-hidden="true">shopping_bag</span> <span data-cart-count>2</span></a>
+          <a class="familias" href="index.html#zona-familias"><span class="icono" aria-hidden="true">lock</span> Zona Familias</a>
+          <a class="boton morado" href="index.html">Mi Aula Virtual</a>
+        </div>
+      </div>
+    </header>
+    <main class="contenedor contenido">
+      <p id="aviso" class="aviso" role="status" aria-live="polite"></p>
+      <!-- Bienvenida -->
+      <section class="tarjeta bienvenida" id="taller">
+        <div>
+          <span class="etiqueta turquesa">Mi taller creativo</span>
+          <h1>¡Hola, Lucas! ¿Qué vamos a crear hoy?</h1>
+          <p>Tienes actividades listas para ponerte manos a la obra con tus lápices y pinceles favoritos.</p>
+          <div class="acciones">
+            <a class="boton azul" href="detalle-curso.html">Continuar último curso</a>
+            <a class="boton borde" href="#mis-cursos">Ver mis proyectos</a>
+          </div>
+        </div>
+        <img src="img/taller-creativo.webp" alt="Mesa de arte con pinturas y un dibujo de un búho" loading="lazy">
+      </section>
+      <!-- Resumen de aprendizaje -->
+      
+<!-- Resumen de aprendizaje -->
+<section>
+    <h2>Mi aprendizaje</h2>
+
+    <div class="rejilla cuatro">
+
+        <div class="tarjeta metrica azul">
+            <span class="icono" aria-hidden="true">school</span>
+            <strong>4</strong>
+            <p>Talleres en marcha</p>
+        </div>
+
+        <div class="tarjeta metrica amarillo">
+            <span class="icono" aria-hidden="true">trending_up</span>
+            <strong>68%</strong>
+            <p>Progreso general</p>
+            <progress aria-label="Progreso general" value="68" max="100">68%</progress>
+        </div>
+
+        <div class="tarjeta metrica rosa">
+            <span class="icono" aria-hidden="true">assignment</span>
+            <strong>3</strong>
+            <p>Por entregar</p>
+        </div>
+
+        <div class="tarjeta metrica morado">
+            <span class="icono" aria-hidden="true">emoji_events</span>
+            <strong>2</strong>
+            <p>Diplomas conseguidos</p>
+        </div>
+
+    </div>
+</section>
+
+      <!-- Cursos activos -->
+      <section id="mis-cursos">
+        <h2>Continúa Creando</h2>
+        <p>Sigue con tus proyectos en marcha paso a paso.</p>
+        <div class="opciones filtros-aula">
+          <button type="button" data-course-filter="all" aria-pressed="true">Todos</button>
+          <button type="button" data-course-filter="drawing" aria-pressed="false">Dibujo</button>
+          <button type="button" data-course-filter="painting" aria-pressed="false">Pintura</button>
+          <button type="button" data-course-filter="crafts" aria-pressed="false">Manualidades</button>
+        </div>
+        <div class="rejilla cuatro" id="course-cards">
+          <article class="tarjeta tarjeta-aula course-card" data-category="drawing">
+            <img src="img/dibujo-monstruos.webp" alt="Niño dibujando monstruos de colores con rotuladores" loading="lazy">
+            <div class="interior">
+              <h3>Monstruos Divertidos y Criaturas</h3>
+              <p>Lección 4/6: Dientes y ojos traviesos</p>
+              <label>Progreso: 65% <progress value="65" max="100">65%</progress></label>
+              <a class="boton azul" href="detalle-curso.html">Continuar lección <span class="icono" aria-hidden="true">play_arrow</span></a>
+            </div>
+          </article>
+          <article class="tarjeta tarjeta-aula course-card" data-category="painting">
+            <img src="img/acuarela-marina.webp" alt="Niña pintando una escena marina con acuarelas" loading="lazy">
+            <div class="interior">
+              <h3>Acuarela Mágica y Texturas</h3>
+              <p>Lección 5/8: El secreto de la sal y el agua</p>
+              <label>Progreso: 80% <progress value="80" max="100">80%</progress></label>
+              <button class="boton azul" type="button" data-leccion="acuarela" aria-haspopup="dialog">Continuar lección <span class="icono" aria-hidden="true">play_arrow</span></button>
+            </div>
+          </article>
+          <article class="tarjeta tarjeta-aula course-card" data-category="crafts">
+            <img src="img/playful-cut-paper-collage-artwork-showing-66b29f.jpg" alt="Collage de papel del sistema solar" loading="lazy">
+            <div class="interior">
+              <h3>Escultura de Cartón &amp; Reciclaje</h3>
+              <p>Lección 2/5: Construye tu nave espacial</p>
+              <label>Progreso: 40% <progress value="40" max="100">40%</progress></label>
+              <button class="boton azul" type="button" data-leccion="carton" aria-haspopup="dialog">Continuar lección <span class="icono" aria-hidden="true">play_arrow</span></button>
+            </div>
+          </article>
+          <article class="tarjeta tarjeta-aula course-card" data-category="drawing">
+            <img src="img/reto-comic.webp" alt="Materiales y plantilla de viñetas para crear un cómic" loading="lazy">
+            <div class="interior">
+              <h3>Historias en Viñetas &amp; Manga</h3>
+              <p>Lección 6/10: Bocadillos y expresiones</p>
+              <label>Progreso: 60% <progress value="60" max="100">60%</progress></label>
+              <button class="boton azul" type="button" data-leccion="comic" aria-haspopup="dialog">Continuar lección <span class="icono" aria-hidden="true">play_arrow</span></button>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- Reto semanal -->
+      <section class="tarjeta reto" id="retos">
+        <div>
+          <span class="etiqueta rosa">Reto creativo semanal</span>
+          <h2>Crea tu propio cómic de 3 viñetas</h2>
+          <p>Imagina un personaje divertido y cuéntanos una pequeña aventura en tres escenas: principio misterioso, sorpresa central y final gracioso.</p>
+          <p>Materiales: papel grueso, rotulador negro, lápices de color y regla.</p>
+          <button type="button" class="boton rosa" data-dialogo="dialogo-reto" aria-haspopup="dialog">Empezar actividad</button>
+        </div>
+        <img src="img/reto-comic.webp" alt="Mesa con plantilla de tres viñetas y materiales para dibujar" loading="lazy">
+      </section>
+      <!-- Medallas -->
+      <section id="medallas">
+        <h2>Mis Logros y Medallas</h2>
+        <p>¡Gana medallas creando arte cada semana!</p>
+        <div class="rejilla cinco">
+          <article class="tarjeta medalla amarillo">
+            <span class="icono" aria-hidden="true">star</span>
+            <h3>Primer Boceto</h3>
+            <p>¡Tu primera práctica!</p>
+            <span class="etiqueta turquesa">Conseguida</span>
+          </article>
+          <article class="tarjeta medalla azul">
+            <span class="icono" aria-hidden="true">palette</span>
+            <h3>Explorador del Color</h3>
+            <p>Usaste más de 10 colores</p>
+            <span class="etiqueta turquesa">Conseguida</span>
+          </article>
+          <article class="tarjeta medalla morado">
+            <span class="icono" aria-hidden="true">bolt</span>
+            <h3>Pincel Veloz</h3>
+            <p>3 días creando seguidos</p>
+            <span class="etiqueta turquesa">Conseguida</span>
+          </article>
+          <article class="tarjeta medalla bloqueada">
+            <span class="icono" aria-hidden="true">rocket_launch</span>
+            <h3>Cohete Creador</h3>
+            <p>Completa 5 lecciones seguidas</p>
+            <span class="etiqueta neutra">Bloqueada</span>
+          </article>
+          <article class="tarjeta medalla bloqueada">
+            <span class="icono" aria-hidden="true">handyman</span>
+            <h3>Maestro Artesano</h3>
+            <p>Construye tu primer proyecto 3D</p>
+            <span class="etiqueta neutra">Bloqueada</span>
+          </article>
+        </div>
+      </section>
+      <section class="tarjeta zona-familias" id="zona-familias">
+        <div>
+          <h2>Zona Familias &amp; Pedagogía</h2>
+          <p>Consulta el progreso de aprendizaje y las actividades de Lucas.</p>
+        </div>
+        <button type="button" class="boton borde" data-dialogo="dialogo-reporte" aria-haspopup="dialog">Ver reportes pedagógicos</button>
+        <button type="button" class="boton azul" data-dialogo="dialogo-familias" aria-haspopup="dialog">Acceso familiar</button>
+      </section>
+      <!-- Ventanas de actividades y zona familiar -->
+      <dialog class="dialogo" id="dialogo-reto" aria-labelledby="titulo-reto">
+        <form method="dialog" class="cerrar-dialogo">
+          <button type="submit" aria-label="Cerrar actividad">×</button>
+        </form>
+        <span class="etiqueta rosa">Reto semanal · 30 min</span>
+        <h2 id="titulo-reto">Tu cómic de 3 viñetas</h2>
+        <p>Prepara papel, lápices de color, rotulador y regla.</p>
+        <div class="pasos-reto">
+          <label><input type="checkbox"> Dibuja a tu personaje y el lugar donde empieza la historia.</label>
+          <label><input type="checkbox"> Inventa una sorpresa y dibuja lo que sucede.</label>
+          <label><input type="checkbox"> Crea un final y añade los bocadillos de diálogo.</label>
+        </div>
+        <p id="estado-reto" role="status">0 de 3 pasos completados</p>
+        <progress id="progreso-reto" aria-label="Progreso del reto" value="0" max="3"></progress>
+        <button class="boton rosa" id="terminar-reto" type="button" disabled>Finalizar actividad</button>
+      </dialog>
+      <dialog class="dialogo" id="dialogo-reporte" aria-labelledby="titulo-reporte">
+        <form method="dialog" class="cerrar-dialogo">
+          <button type="submit" aria-label="Cerrar informe">×</button>
+        </form>
+        <span class="etiqueta azul">Informe de ejemplo</span>
+        <h2 id="titulo-reporte">Progreso de Lucas</h2>
+        <p>Resumen de aprendizaje del perfil ficticio.</p>
+        <label>Progreso general: 68% <progress value="68" max="100">68%</progress></label>
+        <div class="rejilla dos">
+          <div class="dato-informe"><strong>4</strong><p>Talleres en marcha</p></div>
+          <div class="dato-informe"><strong>2</strong><p>Diplomas conseguidos</p></div>
+        </div>
+        <h3>Actividad creativa</h3>
+        <p id="informe-reto">El reto de cómic está pendiente.</p>
+        <p>Próximo paso: continuar los talleres activos a su ritmo.</p>
+        <form method="dialog"><button class="boton azul">Cerrar informe</button></form>
+      </dialog>
+      <dialog class="dialogo" id="dialogo-familias" aria-labelledby="titulo-familias">
+        <form method="dialog" class="cerrar-dialogo">
+          <button type="submit" aria-label="Cerrar acceso familiar">×</button>
+        </form>
+        <h2 id="titulo-familias">Acceso familiar</h2>
+        <p>Prueba el acceso con el código de ejemplo <strong>1234</strong>. No es un sistema de seguridad real.</p>
+        <form id="formulario-pin">
+          <label for="pin-familias">Código de ejemplo</label>
+          <input id="pin-familias" type="text" inputmode="numeric" maxlength="4" pattern="[0-9]{4}" autocomplete="off" required>
+          <p id="estado-pin" role="status"></p>
+          <button class="boton azul" type="submit">Ver informe</button>
+        </form>
+      </dialog>
+      <dialog class="dialogo" id="dialogo-leccion" aria-labelledby="titulo-leccion">
+        <form method="dialog" class="cerrar-dialogo">
+          <button type="submit" aria-label="Cerrar lección">×</button>
+        </form>
+        <span class="etiqueta azul">Actividad de práctica</span>
+        <h2 id="titulo-leccion">Mi próxima lección</h2>
+        <p id="materiales-leccion"></p>
+        <ol id="pasos-leccion"></ol>
+        <form method="dialog"><button class="boton azul">Volver al aula</button></form>
+      </dialog>
+    </main>
+    <!-- Pie de página -->
+    <footer class="pie">
+      <div class="contenedor barra-pie">
+        <div>
+          <a class="marca" href="index.html"><img src="img/logo-aula.webp" alt="Aula Creativa" width="900" height="225"></a>
+          <p>© 2025 Aula Creativa. Prototipo académico de aprendizaje artístico infantil.</p>
+        </div>
+        <nav aria-label="Enlaces del pie">
+          <a href="cursos.html">Cursos</a>
+          <a href="nosotros.html">Sobre nosotros</a>
+          <a href="contacto.html#preguntas">Preguntas frecuentes</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

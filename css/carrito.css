@@ -1,0 +1,147 @@
+/* Carrito: cursos, resumen y cupón */
+.pagina-carrito {
+  background-color: #F9F7FD;
+  background-image: radial-gradient(#E7DFF655 1px, transparent 1px);
+  background-size: 15px 15px;
+}
+.pagina-carrito .contenedor { max-width: 1200px; }
+.pagina-carrito .cabecera .contenedor { max-width: 1280px; }
+.pagina-carrito .tarjeta { border-color: #E8E3F3; }
+
+.carrito-layout { grid-template-columns: minmax(0,2fr) minmax(0,1fr); }
+.pasos {
+  font-size: .8rem;
+  border: 1px solid var(--borde);
+  background: white;
+  padding: 10px 15px;
+  border-radius: 999px;
+}
+.tarjeta-carrito {
+  display: flex;
+  align-items: stretch;
+  gap: 20px;
+}
+.miniatura {
+  width: 30%;
+  min-height: 155px;
+  flex-shrink: 0;
+  border-radius: 18px;
+  background: linear-gradient(180deg,#1E1B4B20 0%,#1E1B4BE8 100%), url("../img/dibujo-monstruos.webp") center / cover;
+  color: white;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.miniatura.turquesa { background: linear-gradient(180deg,#1E1B4B20 0%,#1E1B4BE8 100%), url("../img/acuarela-marina.webp") center / cover; }
+.miniatura-cabecera { align-items: flex-start; gap: 5px; }
+.miniatura small { display: block; color: #FFF4D8; font-size: .72rem; font-weight: 700; }
+.miniatura strong { display: block; }
+.precio-detalle { text-align: right; }
+.precio-detalle small { display: block; font-size: .72rem; color: #006C61; font-weight: 600; }
+.miniatura strong { font-size: .88rem; }
+.datos-carrito {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+  min-width: 0;
+}
+.datos-carrito h3 {
+  flex: 1;
+  margin: 0;
+}
+.eliminar {
+  border: 0;
+  background: white;
+  color: var(--gris);
+  padding: 8px;
+  border-radius: 8px;
+}
+.eliminar:hover {
+  background: #FDE8F3;
+  color: #B11B6E;
+}
+.precio-fila {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--borde);
+}
+.precio-fila label { font-size: .75rem; }
+.recomendado {
+  border: 1px solid var(--borde);
+  padding: 14px;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+}
+.recomendado > .fila { margin-top: auto; }
+.recomendado p {
+  font-size: .8rem;
+  margin: 8px 0;
+}
+.resumen {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  border: 2px solid #D6DFF8 !important;
+  background: radial-gradient(circle at 100% 0%, #EAF0FF 0, transparent 155px), white;
+}
+.resumen > .fila:first-child { padding-bottom: 12px; border-bottom: 1px solid var(--borde); }
+.resumen #abrir-pedido { background: linear-gradient(100deg,#C92377,#B11B6E); box-shadow: 0 7px 16px #B11B6E25; }
+.resumen #abrir-pedido:hover { background: #A31663; }
+.resumen h2, .resumen h3 { margin: 0; }
+.resumen .fila { font-size: .85rem; }
+.fila-cupon {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.fila-cupon input {
+  flex: 1 1 110px;
+  min-width: 0;
+  width: 0;
+  margin: 0;
+}
+.fila-cupon button { flex: 0 0 auto; }
+.resumen > label + .fila-cupon { margin-top: -8px; }
+.total {
+  border-top: 1px dashed var(--borde);
+  padding-top: 18px;
+}
+.total .precio { font-size: 1.9rem; }
+.tarjeta-anadida {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+@media (max-width: 900px) {
+  .carrito-layout { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) {
+  .tarjeta-carrito { flex-direction: column; }
+  .miniatura {
+    width: 100%;
+    min-height: 110px;
+  }
+}
+
+/* Ventana de confirmación */
+.dialogo-pedido {
+  width: min(520px, calc(100% - 32px));
+  max-height: 85dvh;
+  overflow: auto;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  padding: clamp(18px, 4vw, 30px);
+  color: var(--oscuro);
+  background: white;
+  box-shadow: 0 16px 60px #1E1B4B33;
+}
+.dialogo-pedido::backdrop { background: #1E1B4B80; }
+.dialogo-pedido > * + * { margin-top: 16px; }
+.dialogo-pedido ul { padding-left: 22px; overflow-wrap: anywhere; }
+.dialogo-pedido li + li { margin-top: 8px; }
+#abrir-pedido:disabled { opacity: .5; cursor: not-allowed; }

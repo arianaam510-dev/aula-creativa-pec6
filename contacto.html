@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Contacto | Aula Creativa</title>
+    <link href="css/styles.css" rel="stylesheet">
+    <link href="css/contacto.css" rel="stylesheet">
+    <script defer src="js/main.js"></script>
+    <script defer src="js/contacto.js"></script>
+  </head>
+  <body>
+    <!-- Navegación -->
+    <header class="cabecera">
+      <div class="contenedor barra">
+        <a class="marca" href="index.html"><img src="img/logo-aula.webp" alt="Aula Creativa" width="900" height="225"></a>
+        <button aria-controls="navegacion" aria-expanded="false" aria-label="Abrir navegación" class="menu-movil" type="button"><span aria-hidden="true" class="icono">menu</span></button>
+        <nav aria-label="Navegación principal" id="navegacion">
+          <a href="index.html">Inicio</a>
+          <a href="cursos.html">Cursos</a>
+          <a href="nosotros.html">Sobre nosotros</a>
+          <a aria-current="page" href="contacto.html">Contacto</a>
+          <a class="familias-movil" href="index.html#zona-familias">Zona Familias</a>
+        </nav>
+        <div class="acciones-cabecera">
+          <a aria-label="Carrito de compras" class="carrito-icono" href="carrito.html"><span aria-hidden="true" class="icono">shopping_bag</span> <span data-cart-count>2</span></a>
+          <a class="familias" href="index.html#zona-familias"><span aria-hidden="true" class="icono">lock</span> Zona Familias</a>
+          <a class="boton morado" href="index.html">Mi Aula Virtual</a>
+        </div>
+      </div>
+    </header>
+    <main class="contenedor contenido">
+      <p aria-live="polite" class="aviso" id="aviso" role="status"></p>
+      <!-- Presentación -->
+      <section class="cabecera-pagina centrado">
+        <span class="etiqueta turquesa">Atención a familias y centros</span>
+        <h1>¿Hablamos? <span class="texto-color">Contacta con nosotros</span></h1>
+        <p>Si tienes dudas sobre qué curso elegir para tu peque, cómo funciona el aula virtual o necesitas asistencia técnica o pedagógica, escríbenos.</p>
+      </section>
+      <div class="dos-columnas">
+        <!-- Formulario -->
+        <section class="tarjeta formulario">
+          <h2><span aria-hidden="true" class="icono">edit_note</span> Formulario de consulta directa</h2>
+          <p>Selecciona tu perfil:</p>
+          <div aria-label="Perfil" class="opciones perfiles" role="group">
+            <button aria-pressed="true" type="button">Soy una familia / madre / padre</button>
+            <button aria-pressed="false" type="button">Soy un centro escolar / docente</button>
+            <button aria-pressed="false" type="button">Soporte técnico</button>
+          </div>
+          <form id="contact-form">
+            <div class="rejilla dos">
+              <div>
+                <label for="nombre">Nombre y apellidos *</label>
+                <input id="nombre" placeholder="Tu nombre completo..." required type="text">
+              </div>
+              <div>
+                <label for="correo">Correo electrónico *</label>
+                <input id="correo" placeholder="tuemail@ejemplo.com" required type="email">
+              </div>
+            </div>
+            <div class="rejilla dos">
+              <div>
+                <label for="edad">Edad de tu peque</label>
+                <select id="edad">
+                  <option value="">Seleccionar edad</option>
+                  <option>6–7 años</option>
+                  <option>8–9 años</option>
+                  <option>10–12 años</option>
+                  <option>Otro rango</option>
+                </select>
+              </div>
+              <div>
+                <label for="motivo">¿En qué podemos ayudarte?</label>
+                <select id="motivo">
+                  <option value="">Selecciona un motivo</option>
+                  <option>Consulta sobre cursos</option>
+                  <option>Dudas de pago o suscripción</option>
+                  <option>Sugerencia pedagógica</option>
+                  <option>Problema con un vídeo</option>
+                </select>
+              </div>
+            </div>
+            <label for="message-content">Mensaje <small id="char-counter">0 / 500 caracteres</small></label>
+            <textarea id="message-content" maxlength="500" placeholder="Cuéntanos con detalle..." required rows="5"></textarea>
+            <label class="consentimiento"><input required type="checkbox"> Confirmo que soy mayor de edad y he leído el aviso de demostración.</label>
+            <button class="boton rosa" type="submit"><span aria-hidden="true" class="icono">send</span> Enviar mensaje a nuestro equipo</button>
+            <p class="nota">Prototipo académico: utiliza datos ficticios. El formulario no envía ni guarda información.</p>
+          </form>
+        </section>
+        <!-- Canales y preguntas frecuentes -->
+        <aside class="columna">
+          <section class="tarjeta">
+            <h2><span aria-hidden="true" class="icono">support_agent</span> Atención pedagógica directa</h2>
+            <div class="panel-suave">
+              <strong>familias@aulacreativa.es (ejemplo)</strong>
+              <p>Lunes a viernes de 9:00 a 18:00. Canal ficticio.</p>
+            </div>
+          </section>
+          <section class="tarjeta">
+            <h2><span aria-hidden="true" class="icono">chat</span> WhatsApp para dudas rápidas</h2>
+            <div class="panel-suave">
+              <strong>+34 600 000 000</strong>
+              <p>Número ficticio, no conectado.</p>
+              <a class="boton borde" href="#contact-form">Formulario</a>
+            </div>
+          </section>
+          <section class="tarjeta" id="preguntas">
+            <h2><span aria-hidden="true" class="icono">quiz</span> Preguntas Frecuentes rápidas</h2>
+            <details>
+              <summary>¿Qué materiales necesito comprar antes de empezar?</summary>
+              <p>Ningún material costoso. Cada curso utiliza lápiz, papel, tijeras de punta redonda y elementos reciclables del hogar detallados en la ficha previa.</p>
+            </details>
+            <details>
+              <summary>¿Puedo cancelar o cambiar de curso en cualquier momento?</summary>
+              <p>La propuesta contempla flexibilidad para cambiar el itinerario pedagógico. Esta versión no gestiona suscripciones reales.</p>
+            </details>
+            <details>
+              <summary>¿Cómo superviso el avance y los proyectos de mi hijo?</summary>
+              <p>La propuesta contempla un panel familiar con métricas y logros. El seguimiento actual es una demostración.</p>
+            </details>
+          </section>
+        </aside>
+      </div>
+      <section class="tarjeta compromiso">
+        <div>
+          <h2>Estamos aquí para ayudarte</h2>
+          <p>Nuestro equipo está disponible para resolver tus dudas sobre los cursos, las actividades y el funcionamiento del aula virtual.</p>
+        </div>
+        <a class="boton borde" href="nosotros.html">Conoce a nuestro equipo <span class="icono" aria-hidden="true">arrow_forward</span></a>
+      </section>
+    </main>
+    <!-- Pie de página -->
+    <footer class="pie">
+      <div class="contenedor barra-pie">
+        <div>
+          <a class="marca" href="index.html"><img src="img/logo-aula.webp" alt="Aula Creativa" width="900" height="225"></a>
+          <p>© 2025 Aula Creativa. Prototipo académico de aprendizaje artístico infantil.</p>
+        </div>
+        <nav aria-label="Enlaces del pie">
+          <a href="cursos.html">Cursos</a>
+          <a href="nosotros.html">Sobre nosotros</a>
+          <a href="contacto.html#preguntas">Preguntas frecuentes</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

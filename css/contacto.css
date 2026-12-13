@@ -1,0 +1,51 @@
+/* Contacto: formulario, canales y preguntas */
+.formulario { border-top: 5px solid var(--morado); }
+.formulario h2 { margin-bottom: 18px; }
+.perfiles { margin: 10px 0 24px; }
+.perfiles button { flex: 1 1 130px; }
+#contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+#contact-form .rejilla { margin-top: 0; }
+#contact-form > textarea { margin-top: -10px; }
+.panel-suave .boton { margin-top: 12px; }
+.perfiles { align-items: stretch; }
+#char-counter {
+  float: right;
+  font-weight: 400;
+}
+.consentimiento {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 14px;
+  background: #F5F4FB;
+  border-radius: 12px;
+}
+#contact-form .boton { width: 100%; }
+#contact-form .nota { text-align: center; }
+details {
+  border: 1px solid var(--borde);
+  border-radius: 14px;
+  padding: 12px;
+  margin-top: 12px;
+}
+summary {
+  font-weight: 600;
+  cursor: pointer;
+  font-size: .9rem;
+}
+details p {
+  margin-top: 10px;
+  font-size: .85rem;
+}
+.compromiso {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.compromiso > div { flex: 1 1 420px; min-width: 0; }

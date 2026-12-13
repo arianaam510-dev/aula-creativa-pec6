@@ -1,0 +1,90 @@
+/* Bienvenida, progreso y actividades */
+.bienvenida, .reto {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  align-items: center;
+  gap: 28px;
+  background: linear-gradient(130deg,#fff,#F1EDFF);
+}
+.bienvenida h1 { margin: 12px 0; }
+
+/* Reto semanal: texto, materiales y botón con separación uniforme. */
+.reto > div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+}
+.reto h2, .reto p + p { margin: 0; }
+.reto .boton { margin-top: 6px; }
+.bienvenida img, .reto img {
+  border-radius: 20px;
+  width: 100%;
+  aspect-ratio: 16/10;
+  object-fit: cover;
+}
+.metrica {
+  position: relative;
+  border: 2px solid #DCE5FF;
+}
+.metrica strong {
+  display: block;
+  font-size: 2.4rem;
+  font-weight: 800;
+}
+.metrica .icono {
+  color: var(--azul);
+  float: right;
+}
+.metrica.amarillo { border-color: #FFE3A0; }
+.metrica.rosa { border-color: #FFD0E9; }
+.metrica.morado { border-color: #DCD0FF; }
+.filtros-aula { margin-top: 14px; }
+.medalla {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border: 2px solid #DCD0FF;
+}
+.medalla .icono {
+  font-size: 2.5rem;
+  color: var(--morado);
+  margin-bottom: 12px;
+}
+.medalla.azul .icono { color: var(--azul); }
+.medalla.amarillo .icono { color: #966300; }
+.medalla.bloqueada {
+  border-style: dashed;
+  background: #F2F2F9;
+}
+.medalla.bloqueada .icono { color: #72788C; }
+.medalla p {
+  font-size: .8rem;
+  margin-bottom: 10px;
+}
+.medalla .etiqueta { margin-top: auto; }
+.zona-familias {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: var(--oscuro);
+  color: white;
+  flex-wrap: wrap;
+}
+.zona-familias div { flex: 1 1 280px; }
+.zona-familias p { color: #E3E0F2; }
+@media (max-width: 760px) {
+  .bienvenida, .reto { grid-template-columns: 1fr; }
+}
+
+
+/* Actividad semanal e informe familiar */
+.pasos-reto { display: grid; gap: 12px; }
+.pasos-reto label { display: flex; gap: 10px; align-items: flex-start; }
+.pasos-reto input { accent-color: var(--azul); margin-top: 6px; flex: 0 0 auto; }
+.dato-informe { padding: 14px; background: var(--fondo); border-radius: 12px; }
+.dato-informe strong { font-size: 1.5rem; color: var(--azul); }
+#formulario-pin { display: grid; gap: 10px; }
+#pin-familias { width: 100%; padding: 10px; border: 1px solid var(--borde); border-radius: 10px; }

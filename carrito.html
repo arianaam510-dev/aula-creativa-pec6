@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de compras | Aula Creativa</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/carrito.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/carrito.js" defer></script>
+  </head>
+  <body class="pagina-carrito">
+    <!-- Navegación -->
+    <header class="cabecera">
+      <div class="contenedor barra">
+        <a class="marca" href="index.html"><img src="img/logo-aula.webp" alt="Aula Creativa" width="900" height="225"></a>
+        <button class="menu-movil" type="button" aria-label="Abrir navegación" aria-expanded="false" aria-controls="navegacion"><span class="icono" aria-hidden="true">menu</span></button>
+        <nav id="navegacion" aria-label="Navegación principal">
+          <a href="index.html">Inicio</a>
+          <a href="cursos.html">Cursos</a>
+          <a href="nosotros.html">Sobre nosotros</a>
+          <a href="contacto.html">Contacto</a>
+          <a class="familias-movil" href="index.html#zona-familias">Zona Familias</a>
+        </nav>
+        <div class="acciones-cabecera">
+          <a class="carrito-icono" href="carrito.html" aria-label="Carrito de compras"><span class="icono" aria-hidden="true">shopping_bag</span> <span data-cart-count>2</span></a>
+          <a class="familias" href="index.html#zona-familias"><span class="icono" aria-hidden="true">lock</span> Zona Familias</a>
+          <a class="boton morado" href="index.html">Mi Aula Virtual</a>
+        </div>
+      </div>
+    </header>
+    <main class="contenedor contenido">
+      <p id="aviso" class="aviso" role="status" aria-live="polite"></p>
+      <!-- Encabezado -->
+      <section class="cabecera-pagina">
+        <p class="migas"><a href="index.html">Inicio</a> / Carrito de compras</p>
+        <div class="fila">
+          <div>
+            <span class="etiqueta turquesa">Paso seguro de matriculación</span>
+            <h1>Tu carrito creativo ✨</h1>
+            <p>¡Todo listo para comenzar una nueva aventura artística!</p>
+          </div>
+          <p class="pasos">1. Carrito → 2. Confirmación → 3. Inscripción</p>
+        </div>
+      </section>
+      <div class="dos-columnas carrito-layout">
+        <!-- Cursos seleccionados -->
+        <section aria-label="Artículos del carrito" class="columna">
+          <h2>Cursos seleccionados <span class="etiqueta azul" data-cart-item-count-label>2 ítems</span></h2>
+          <div id="lista-carrito" class="columna">
+            <article class="tarjeta tarjeta-carrito" data-cart-item data-cart-price="29">
+              <div class="miniatura azul">
+                <div class="fila miniatura-cabecera">
+                  <span class="etiqueta morado">✦ TALLER</span>
+                  <span class="icono" aria-hidden="true">draw</span>
+                </div>
+                <div><small>¡SUPER CREATIVO!</small><strong>Monstruos &amp; Doodles</strong></div>
+              </div>
+              <div class="datos-carrito">
+                <div class="fila">
+                  <h3>Laboratorio de Monstruos: Dibujo creativo desde cero</h3>
+                  <button class="eliminar" type="button" data-cart-remove aria-label="Eliminar Laboratorio de Monstruos: Dibujo creativo desde cero"><span class="icono" aria-hidden="true">delete</span></button>
+                </div>
+                <div class="etiquetas">
+                  <span class="etiqueta turquesa">Dibujo creativo</span>
+                  <span class="etiqueta amarillo">Edad: 6 a 9 años</span>
+                  <span class="etiqueta morado">Principiante</span>
+                  <span class="etiqueta neutra">8 videolecciones (1h 45m)</span>
+                </div>
+                <div class="fila precio-fila">
+                  <label><input type="checkbox"> ¿Es un regalo para otro peque?</label>
+                  <div class="precio-detalle"><strong class="precio">29,00 €</strong><small>Pago único con acceso ilimitado</small></div>
+                </div>
+              </div>
+            </article>
+            <article class="tarjeta tarjeta-carrito" data-cart-item data-cart-price="25">
+              <div class="miniatura turquesa">
+                <div class="fila miniatura-cabecera">
+                  <span class="etiqueta azul">TÉCNICAS</span>
+                  <span class="icono" aria-hidden="true">water</span>
+                </div>
+                <div><small>AGUA Y COLOR</small><strong>Mundo Marino Multicolor</strong></div>
+              </div>
+              <div class="datos-carrito">
+                <div class="fila">
+                  <h3>Mundo Submarino con Manchas de Acuarela</h3>
+                  <button class="eliminar" type="button" data-cart-remove aria-label="Eliminar Mundo Submarino con Manchas de Acuarela"><span class="icono" aria-hidden="true">delete</span></button>
+                </div>
+                <div class="etiquetas">
+                  <span class="etiqueta turquesa">Acuarela y témperas</span>
+                  <span class="etiqueta amarillo">Edad: 7 a 10 años</span>
+                  <span class="etiqueta morado">Iniciación</span>
+                  <span class="etiqueta neutra">6 proyectos prácticos</span>
+                </div>
+                <div class="fila precio-fila">
+                  <label><input type="checkbox"> ¿Es un regalo para otro peque?</label>
+                  <div class="precio-detalle"><strong class="precio">25,00 €</strong><small>Materiales domésticos</small></div>
+                </div>
+              </div>
+            </article>
+          </div>
+          <p data-cart-empty hidden>Tu carrito está vacío. Añade un curso para comenzar.</p>
+          <a class="enlace" href="cursos.html">← Seguir explorando cursos</a>
+          <section class="tarjeta">
+            <div class="fila"><h3>También te puede gustar</h3><span class="dato">Cursos recomendados</span></div>
+            <div class="rejilla dos">
+              <article class="recomendado">
+                <h4>Esculturas con Plastilina y Cartón Reciclado</h4>
+                <p>6 a 9 años · Manualidades</p>
+                <div class="fila">
+                  <strong>29 €</strong>
+                  <button type="button" class="boton borde" data-cart-add data-cart-price="29" data-title="Esculturas con Plastilina y Cartón Reciclado">+ Añadir</button>
+                </div>
+              </article>
+              <article class="recomendado">
+                <h4>Mi Primer Cómic de 4 Viñetas</h4>
+                <p>8 a 12 años · Cómic y narrativa</p>
+                <div class="fila">
+                  <strong>32 €</strong>
+                  <button type="button" class="boton borde" data-cart-add data-cart-price="32" data-title="Mi Primer Cómic de 4 Viñetas">+ Añadir</button>
+                </div>
+              </article>
+            </div>
+          </section>
+        </section>
+        <!-- Resumen y cupón -->
+        <aside class="columna">
+          <section class="tarjeta resumen">
+            <div class="fila">
+              <h2>Resumen del pedido</h2>
+              <span class="etiqueta azul" data-cart-course-count>2 cursos</span>
+            </div>
+            <div class="fila">
+              <span data-cart-subtotal-label>Subtotal (2 actividades)</span>
+              <strong id="subtotal-pedido">54,00 €</strong>
+            </div>
+            <div class="fila">
+              <span>Impuestos incluidos (IVA 21%)</span>
+              <strong>Incluido</strong>
+            </div>
+            <div class="fila">
+              <span>Gastos de gestión digital</span>
+              <span class="etiqueta turquesa">Gratis</span>
+            </div>
+            <label for="coupon-input">¿Tienes un cupón escolar o descuento?</label>
+            <div class="fila-cupon">
+              <input id="coupon-input" placeholder="Código promocional">
+              <button type="button" class="boton morado" data-coupon-apply>Aplicar</button>
+            </div>
+            <p class="nota">Prueba el código AULA10 (descuento simulado).</p>
+            <div class="fila" id="fila-descuento" hidden><span>Descuento (10%)</span><strong id="descuento-pedido"></strong></div>
+            <div class="fila total">
+              <h3>Total del pedido</h3>
+              <strong class="precio" data-cart-total>54,00 €</strong>
+            </div>
+            <p class="nota">Pago único sin renovaciones</p>
+            <button type="button" class="boton rosa" id="abrir-pedido">Continuar al pago <span class="icono" aria-hidden="true">arrow_forward</span></button>
+          </section>
+          <section class="tarjeta">
+            <h3>Garantías de Aula Creativa</h3>
+            <p><span class="icono" aria-hidden="true">lock</span> Sin datos bancarios</p>
+            <p><span class="icono" aria-hidden="true">all_inclusive</span> Acceso online ilimitado</p>
+            <p><span class="icono" aria-hidden="true">support_agent</span> Soporte pedagógico y técnico</p>
+          </section>
+        </aside>
+      </div>
+    </main>
+    <!-- Confirmación de inscripción simulada -->
+    <dialog id="dialogo-pedido" class="dialogo-pedido" aria-labelledby="titulo-pedido">
+      <h2 id="titulo-pedido">Confirma tu inscripción</h2>
+      <p>Revisa los cursos seleccionados antes de continuar.</p>
+      <ul id="cursos-pedido"></ul>
+      <p class="nota" id="descuento-confirmacion" hidden></p>
+      <div class="fila total">
+        <strong>Total del pedido</strong>
+        <strong class="precio" id="total-pedido"></strong>
+      </div>
+      <p class="nota">Inscripción de demostración. No se realizará ningún cobro.</p>
+      <div class="fila">
+        <button type="button" class="boton borde" id="cancelar-pedido" autofocus>Volver</button>
+        <button type="button" class="boton rosa" id="confirmar-pedido">Confirmar inscripción</button>
+      </div>
+    </dialog>
+    <!-- Pie de página -->
+    <footer class="pie">
+      <div class="contenedor barra-pie">
+        <div>
+          <a class="marca" href="index.html"><img src="img/logo-aula.webp" alt="Aula Creativa" width="900" height="225"></a>
+          <p>© 2025 Aula Creativa. Prototipo académico de aprendizaje artístico infantil.</p>
+        </div>
+        <nav aria-label="Enlaces del pie">
+          <a href="cursos.html">Cursos</a>
+          <a href="nosotros.html">Sobre nosotros</a>
+          <a href="contacto.html#preguntas">Preguntas frecuentes</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

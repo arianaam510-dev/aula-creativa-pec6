@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Catálogo de cursos | Aula Creativa</title>
+    <link href="css/styles.css" rel="stylesheet">
+    <link href="css/cursos.css" rel="stylesheet">
+    <script defer src="js/main.js"></script>
+    <script defer src="js/cursos.js"></script>
+  </head>
+  <body>
+    <!-- Navegación -->
+    <header class="cabecera">
+      <div class="contenedor barra">
+        <a class="marca" href="index.html"><img src="img/logo-aula.webp" alt="Aula Creativa" width="900" height="225"></a>
+        <button aria-controls="navegacion" aria-expanded="false" aria-label="Abrir navegación" class="menu-movil" type="button"><span aria-hidden="true" class="icono">menu</span></button>
+        <nav aria-label="Navegación principal" id="navegacion">
+          <a href="index.html">Inicio</a>
+          <a aria-current="page" href="cursos.html">Cursos</a>
+          <a href="nosotros.html">Sobre nosotros</a>
+          <a href="contacto.html">Contacto</a>
+          <a class="familias-movil" href="index.html#zona-familias">Zona Familias</a>
+        </nav>
+        <div class="acciones-cabecera">
+          <a aria-label="Carrito de compras" class="carrito-icono" href="carrito.html"><span aria-hidden="true" class="icono">shopping_bag</span> <span data-cart-count>2</span></a>
+          <a class="familias" href="index.html#zona-familias"><span aria-hidden="true" class="icono">lock</span> Zona Familias</a>
+          <a class="boton morado" href="index.html">Mi Aula Virtual</a>
+        </div>
+      </div>
+    </header>
+    <main class="contenedor contenido">
+      <p aria-live="polite" class="aviso" id="aviso" role="status"></p>
+      <!-- Título y buscador -->
+      <section class="cabecera-pagina">
+        <p class="migas"><a href="index.html">Inicio</a> / Cursos</p>
+        <h1>Catálogo de Cursos Creativos</h1>
+        <p>Explora nuestros cursos prácticos de arte diseñados para niños de 6 a 12 años. Aprende paso a paso a tu propio ritmo.</p>
+      </section>
+      <section aria-label="Buscar cursos" class="tarjeta buscador">
+        <div>
+          <label for="course-search">Buscar cursos</label>
+          <input id="course-search" placeholder="Buscar cursos, técnicas o materiales..." type="search">
+        </div>
+        <p><strong data-course-count>6</strong> cursos encontrados</p>
+        <div>
+          <label for="orden">Ordenar por</label>
+          <select data-course-sort id="orden">
+            <option value="popular">Más populares</option>
+            <option value="rating">Mejor valoración</option>
+            <option value="newest">Orden original</option>
+            <option value="duration">Número de lecciones</option>
+          </select>
+        </div>
+      </section>
+      <!-- Filtros -->
+      <section aria-label="Filtrar cursos" class="tarjeta filtros">
+        <div class="grupo-filtro">
+          <strong>Disciplinas artísticas</strong>
+          <div class="opciones">
+            <button aria-pressed="true" data-course-category-filter="all" type="button">Todos</button>
+            <button aria-pressed="false" data-course-category-filter="drawing" type="button">Dibujo creativo</button>
+            <button aria-pressed="false" data-course-category-filter="painting" type="button">Pintura y color</button>
+            <button aria-pressed="false" data-course-category-filter="illustration" type="button">Ilustración y cómic</button>
+            <button aria-pressed="false" data-course-category-filter="crafts" type="button">Manualidades y modelado</button>
+          </div>
+        </div>
+        <div class="grupo-filtro">
+          <strong>Rango de edad</strong>
+          <div class="opciones">
+            <button aria-pressed="true" data-course-age-filter="all" type="button">Todas las edades</button>
+            <button aria-pressed="false" data-course-age-filter="6-8" type="button">6 a 8 años (Iniciación)</button>
+            <button aria-pressed="false" data-course-age-filter="9-12" type="button">9 a 12 años (Exploradores)</button>
+          </div>
+        </div>
+        <div class="grupo-filtro">
+          <strong>Formato / duración</strong>
+          <div class="opciones">
+            <button aria-pressed="false" data-course-duration-filter="short" type="button">Hasta 6 lecciones</button>
+            <button aria-pressed="false" data-course-duration-filter="complete" type="button">Cursos completos 4-8 lecciones</button>
+          </div>
+        </div>
+      </section>
+      <!-- Cursos: edita cada tarjeta directamente aquí -->
+      <section aria-labelledby="titulo-cursos">
+        <h2 id="titulo-cursos">Cursos destacados</h2>
+        <p hidden id="no-course-results">No hay cursos que coincidan con tu búsqueda.</p>
+        <div class="rejilla tres" id="course-list">
+          <article class="tarjeta tarjeta-curso" data-age-max="9" data-age-min="6" data-category="drawing" data-lessons="8" data-rating="4.9" data-reviews="128">
+            <img alt="Niño dibujando monstruos de colores con rotuladores" loading="lazy" src="img/dibujo-monstruos.webp">
+            <div class="interior">
+              <div class="etiquetas">
+                <span class="etiqueta turquesa">6–9 años</span>
+                <span class="etiqueta azul">Dibujo</span>
+              </div>
+              <p class="dato">★ 4.9 (128 reseñas) · 8 lecciones</p>
+              <h3>Laboratorio de Monstruos: Dibujo creativo desde cero</h3>
+              <p>Aprende a inventar criaturas divertidas usando círculos mágicos, texturas rayadas y emociones disparatadas.</p>
+              <p class="docente"><img alt="Profe Rosa Del Monte" loading="lazy" src="img/profe-rosa-del-monte-fc04b1.jpg"> Profe Rosa Del Monte</p>
+              <a class="boton azul" href="detalle-curso.html">Ver detalles del curso <span aria-hidden="true" class="icono">arrow_forward</span></a>
+            </div>
+          </article>
+          <article class="tarjeta tarjeta-curso" data-age-max="12" data-age-min="8" data-category="painting" data-lessons="10" data-rating="4.8" data-reviews="94">
+            <img alt="Niña pintando una escena marina con acuarelas" loading="lazy" src="img/acuarela-marina.webp">
+            <div class="interior">
+              <div class="etiquetas">
+                <span class="etiqueta turquesa">8–12 años</span>
+                <span class="etiqueta turquesa">Acuarela</span>
+              </div>
+              <p class="dato">★ 4.8 (94 reseñas) · 10 lecciones</p>
+              <h3>Pintura con Acuarelas Mágicas y Efectos de Sal</h3>
+              <p>Experimenta con degradados cósmicos, capas translúcidas y texturas cristalinas aplicando sal marina y agua pura.</p>
+              <p class="docente"><img alt="Profe Javier Martín" loading="lazy" src="img/profe-javier-martin-8ae502.jpg"> Profe Javier Martín</p>
+              <button class="boton azul" data-detalle aria-haspopup="dialog" type="button">Ver detalles del curso <span aria-hidden="true" class="icono">arrow_forward</span></button>
+            </div>
+          </article>
+          <article class="tarjeta tarjeta-curso" data-age-max="10" data-age-min="6" data-category="crafts" data-lessons="6" data-rating="5.0" data-reviews="210">
+            <img alt="Esculturas con Plastilina y Cartón Reciclado" loading="lazy" src="img/esculturas-con-plastilina-y-carton-recicla-c253e1.jpg">
+            <div class="interior">
+              <div class="etiquetas">
+                <span class="etiqueta turquesa">6–10 años</span>
+                <span class="etiqueta amarillo">Manualidades</span>
+              </div>
+              <p class="dato">★ 5.0 (210 reseñas) · 6 lecciones</p>
+              <h3>Esculturas con Plastilina y Cartón Reciclado</h3>
+              <p>Convierte envases y cajas cotidianas en castillos fantásticos y figuras 3D con plastilina no tóxica y pegamento seguro.</p>
+              <p class="docente"><img alt="Profe Laura Ramos" loading="lazy" src="img/profe-laura-ramos-31fe51.jpg"> Profe Laura Ramos</p>
+              <button class="boton azul" data-detalle aria-haspopup="dialog" type="button">Ver detalles del curso <span aria-hidden="true" class="icono">arrow_forward</span></button>
+            </div>
+          </article>
+          <article class="tarjeta tarjeta-curso" data-age-max="12" data-age-min="8" data-category="illustration" data-lessons="9" data-rating="4.9" data-reviews="185">
+            <img alt="Materiales y plantilla de viñetas para crear un cómic" loading="lazy" src="img/reto-comic.webp">
+            <div class="interior">
+              <div class="etiquetas">
+                <span class="etiqueta turquesa">8–12 años</span>
+                <span class="etiqueta rosa">Ilustración</span>
+              </div>
+              <p class="dato">★ 4.9 (185 reseñas) · 9 lecciones</p>
+              <h3>Crea tu Primer Cómic: Personajes y Bocadillos</h3>
+              <p>Descubre cómo narrar historias visuales: viñetas dinámicas, expresiones faciales y divertidos efectos de sonido.</p>
+              <p class="docente"><img alt="Profe Marcos Soto" loading="lazy" src="img/profe-marcos-soto-a79b19.jpg"> Profe Marcos Soto</p>
+              <button class="boton azul" data-detalle aria-haspopup="dialog" type="button">Ver detalles del curso <span aria-hidden="true" class="icono">arrow_forward</span></button>
+            </div>
+          </article>
+          <article class="tarjeta tarjeta-curso" data-age-max="8" data-age-min="6" data-category="painting" data-lessons="5" data-rating="4.7" data-reviews="78">
+            <img alt="Témperas y Sellos Botánicos Caseros" loading="lazy" src="img/temperas-y-sellos-botanicos-caseros-d89452.jpg">
+            <div class="interior">
+              <div class="etiquetas">
+                <span class="etiqueta turquesa">6–8 años</span>
+                <span class="etiqueta turquesa">Estampación</span>
+              </div>
+              <p class="dato">★ 4.7 (78 reseñas) · 5 lecciones</p>
+              <h3>Témperas y Sellos Botánicos Caseros</h3>
+              <p>Utiliza hojas de jardín, patatas y esponjas para crear patrones repetitivos y tarjetas de felicitación únicas.</p>
+              <p class="docente"><img alt="Profe Lucía Vega" loading="lazy" src="img/profe-lucia-vega-cce07d.jpg"> Profe Lucía Vega</p>
+              <button class="boton azul" data-detalle aria-haspopup="dialog" type="button">Ver detalles del curso <span aria-hidden="true" class="icono">arrow_forward</span></button>
+            </div>
+          </article>
+          <article class="tarjeta tarjeta-curso" data-age-max="12" data-age-min="8" data-category="drawing" data-lessons="12" data-rating="4.9" data-reviews="164">
+            <img alt="Animales Fantásticos y Criaturas Mitológicas" loading="lazy" src="img/animales-fantasticos-y-criaturas-mitologic-24fd4d.jpg">
+            <div class="interior">
+              <div class="etiquetas">
+                <span class="etiqueta turquesa">8–12 años</span>
+                <span class="etiqueta morado">Lápices de color</span>
+              </div>
+              <p class="dato">★ 4.9 (164 reseñas) · 12 lecciones</p>
+              <h3>Animales Fantásticos y Criaturas Mitológicas</h3>
+              <p>Domina la mezcla de capas de color y degradados suaves para dar vida a dragones, pegasos y fénix legendarios.</p>
+              <p class="docente"><img alt="Profe Elena Montes" loading="lazy" src="img/profe-elena-montes-576f3b.jpg"> Profe Elena Montes</p>
+              <button class="boton azul" data-detalle aria-haspopup="dialog" type="button">Ver detalles del curso <span aria-hidden="true" class="icono">arrow_forward</span></button>
+            </div>
+          </article>
+        </div>
+      </section>
+      <!-- Orientación para familias -->
+      <section class="tarjeta orientacion">
+        <h2>¿No sabes cuál elegir?</h2>
+        <p>Descubre el curso ideal en nuestro cuestionario orientativo.</p>
+        <p id="quiz-step">Paso 1 de 3</p>
+        <div class="grupo-filtro">
+          <strong>¿Qué edad tiene tu peque?</strong>
+          <div class="opciones">
+            <button aria-pressed="false" class="quiz-choice" data-quiz-group="age" data-quiz-value="6-7" type="button">6 - 7 años</button>
+            <button aria-pressed="false" class="quiz-choice" data-quiz-group="age" data-quiz-value="8-9" type="button">8 - 9 años</button>
+            <button aria-pressed="false" class="quiz-choice" data-quiz-group="age" data-quiz-value="10-12" type="button">10 - 12 años</button>
+          </div>
+        </div>
+        <div class="grupo-filtro">
+          <strong>¿Qué le gusta hacer?</strong>
+          <div class="opciones">
+            <button aria-pressed="false" class="quiz-choice" data-quiz-group="interest" data-quiz-value="drawing" type="button">Garabatear y llenar cuadernos</button>
+            <button aria-pressed="false" class="quiz-choice" data-quiz-group="interest" data-quiz-value="crafts" type="button">Recortar y construir cosas en 3D</button>
+          </div>
+        </div>
+        <div class="grupo-filtro">
+          <strong>¿Qué formato prefiere?</strong>
+          <div class="opciones">
+            <button aria-pressed="false" class="quiz-choice" data-quiz-group="format" data-quiz-value="short" type="button">Un proyecto de hasta 6 lecciones</button>
+            <button aria-pressed="false" class="quiz-choice" data-quiz-group="format" data-quiz-value="weekly" type="button">Un curso de 4 a 8 lecciones</button>
+          </div>
+        </div>
+        <button class="boton rosa" data-course-recommendation type="button">Ver recomendación</button>
+        <p hidden id="recommendation-result" role="status"></p>
+      </section>
+      <dialog class="dialogo" id="detalle-rapido" aria-labelledby="titulo-detalle-rapido">
+        <form method="dialog" class="cerrar-dialogo">
+          <button type="submit" aria-label="Cerrar ficha">×</button>
+        </form>
+        <img id="imagen-detalle-rapido" src="img/dibujo-monstruos.webp" alt="">
+        <h2 id="titulo-detalle-rapido"></h2>
+        <p id="datos-detalle-rapido"></p>
+        <p id="texto-detalle-rapido"></p>
+        <p id="docente-detalle-rapido"></p>
+        <form method="dialog"><button class="boton azul">Volver a cursos</button></form>
+      </dialog>
+    </main>
+    <!-- Pie de página -->
+    <footer class="pie">
+      <div class="contenedor barra-pie">
+        <div>
+          <a class="marca" href="index.html"><img src="img/logo-aula.webp" alt="Aula Creativa" width="900" height="225"></a>
+          <p>© 2025 Aula Creativa. Prototipo académico de aprendizaje artístico infantil.</p>
+        </div>
+        <nav aria-label="Enlaces del pie">
+          <a href="cursos.html">Cursos</a>
+          <a href="nosotros.html">Sobre nosotros</a>
+          <a href="contacto.html#preguntas">Preguntas frecuentes</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

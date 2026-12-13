@@ -1,0 +1,39 @@
+/* Catálogo: buscador, filtros y tarjetas */
+.buscador {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(160px, .35fr);
+  gap: 18px;
+  align-items: end;
+}
+.buscador p {
+  padding-bottom: 12px;
+  font-size: .85rem;
+}
+.filtros {
+  background: #F2F1FA;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.grupo-filtro strong {
+  display: block;
+  margin-bottom: 8px;
+  font-size: .85rem;
+}
+.tarjeta-curso .docente { font-size: .8rem; margin-top: auto; }
+.tarjeta-curso .docente + .boton { margin-top: 0; }
+.orientacion {
+  background: linear-gradient(120deg,#FFF7DB,#F5EDFF);
+  display: grid;
+  gap: 18px;
+}
+.orientacion .boton { justify-self: start; }
+#recommendation-result {
+  padding: 15px;
+  background: white;
+  border-radius: 12px;
+}
+@media (max-width: 760px) {
+  .buscador { grid-template-columns: 1fr; }
+  .buscador p { padding: 0; }
+}

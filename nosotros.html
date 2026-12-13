@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre nosotros | Aula Creativa</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/nosotros.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <!-- Navegación -->
+    <header class="cabecera">
+      <div class="contenedor barra">
+        <a class="marca" href="index.html"><img src="img/logo-aula.webp" alt="Aula Creativa" width="900" height="225"></a>
+        <button class="menu-movil" type="button" aria-label="Abrir navegación" aria-expanded="false" aria-controls="navegacion"><span class="icono" aria-hidden="true">menu</span></button>
+        <nav id="navegacion" aria-label="Navegación principal">
+          <a href="index.html">Inicio</a>
+          <a href="cursos.html">Cursos</a>
+          <a href="nosotros.html" aria-current="page">Sobre nosotros</a>
+          <a href="contacto.html">Contacto</a>
+          <a class="familias-movil" href="index.html#zona-familias">Zona Familias</a>
+        </nav>
+        <div class="acciones-cabecera">
+          <a class="carrito-icono" href="carrito.html" aria-label="Carrito de compras"><span class="icono" aria-hidden="true">shopping_bag</span> <span data-cart-count>2</span></a>
+          <a class="familias" href="index.html#zona-familias"><span class="icono" aria-hidden="true">lock</span> Zona Familias</a>
+          <a class="boton morado" href="index.html">Mi Aula Virtual</a>
+        </div>
+      </div>
+    </header>
+    <main class="contenedor contenido">
+      <p id="aviso" class="aviso" role="status" aria-live="polite"></p>
+      <!-- Misión -->
+      <section class="cabecera-pagina centrado">
+        <span class="etiqueta turquesa">Nuestra misión y equipo</span>
+        <h1>Creemos que todos los niños nacen con un <span class="texto-color">artista dentro</span></h1>
+        <p>Aula Creativa nació con la vocación de transformar el tiempo de pantalla de los más pequeños en momentos de exploración, juego y desarrollo emocional a través de las artes plásticas.</p>
+      </section>
+      <figure class="imagen-mision">
+        <img src="img/taller-ninos.webp" alt="Docente y niños pintando juntos en un taller de arte" loading="lazy">
+        <figcaption>Taller interactivo de niños y docentes · ¡Manos a la obra!</figcaption>
+      </figure>
+      <!-- Pilares -->
+      <section>
+        <h2 class="centrado">Nuestro Enfoque Pedagógico</h2>
+        <p class="centrado">Diseñado por expertos en educación infantil para incentivar la curiosidad sin juicios ni barreras técnicas.</p>
+        <div class="rejilla cuatro">
+          <article class="tarjeta">
+            <span class="icono-caja turquesa"><span class="icono" aria-hidden="true">draw</span></span>
+            <h3>Proceso antes que resultado</h3>
+            <p>El valor está en experimentar y mancharse las manos, sin presión por el dibujo 'perfecto'.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono-caja morado"><span class="icono" aria-hidden="true">shield_person</span></span>
+            <h3>Seguridad e intimidad</h3>
+            <p>Espacio 100% libre de anuncios, seguro y moderado por educadores infantiles certificados.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono-caja amarillo"><span class="icono" aria-hidden="true">content_cut</span></span>
+            <h3>Materiales accesibles</h3>
+            <p>Actividades pensadas para usar lo que ya hay en cualquier hogar (cartón, lápices, tijeras escolares, témperas).</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono-caja rosa"><span class="icono" aria-hidden="true">pace</span></span>
+            <h3>Ritmo libre y sin estrés</h3>
+            <p>Clases grabadas de alta calidad para pausar, repetir y crear sin prisas ni calendarios obligatorios.</p>
+          </article>
+        </div>
+      </section>
+      <!-- Historia -->
+      <section class="tarjeta historia">
+        <div>
+          <span class="etiqueta amarillo">Nuestra trayectoria</span>
+          <h2>De un aula pequeña de Bellas Artes a hogares de todo el país</h2>
+          <p>Aula Creativa comenzó en 2021 cuando un grupo de profesores de Bellas Artes y pedagogos infantiles nos dimos cuenta del agotamiento digital de los niños en edad escolar.</p>
+          <p>Decidimos crear una plataforma que funcionara como una mesa de trabajo real. Guiamos paso a paso con calidez humana y retos abiertos.</p>
+          <div class="rejilla tres">
+            <strong>+15.000 obras</strong>
+            <strong>100% sin publicidad</strong>
+            <strong>6–12 años</strong>
+          </div>
+        </div>
+        <div class="viaje">
+          <span class="icono" aria-hidden="true">auto_stories</span>
+          <h3>El viaje de expresión</h3>
+          <p>Curiosidad → Creación → Autoestima</p>
+        </div>
+      </section>
+      <!-- Equipo docente -->
+      <section>
+        <h2>El Equipo Docente</h2>
+        <p>Artistas especializados en pedagogía y psicología evolutiva infantil.</p>
+        <div class="rejilla cuatro">
+          <article class="tarjeta profesor">
+            <img src="img/rosa-del-monte-4a5d63.jpg" alt="Rosa Del Monte" loading="lazy">
+            <h3>Rosa Del Monte</h3>
+            <p>Graduada en Bellas Artes; apasionada por el cuento gráfico y acuarelas fluidas.</p>
+          </article>
+          <article class="tarjeta profesor">
+            <img src="img/javier-martin-753871.jpg" alt="Javier Martín" loading="lazy">
+            <h3>Javier Martín</h3>
+            <p>Especialista en teoría del color lúdico y técnicas mixtas no tóxicas.</p>
+          </article>
+          <article class="tarjeta profesor">
+            <img src="img/laura-ramos-c61d68.jpg" alt="Laura Ramos" loading="lazy">
+            <h3>Laura Ramos</h3>
+            <p>Transforma cajas de cereales y tapones en mundos tridimensionales con volumen.</p>
+          </article>
+          <article class="tarjeta profesor">
+            <img src="img/marcos-soto-50266e.jpg" alt="Marcos Soto" loading="lazy">
+            <h3>Marcos Soto</h3>
+            <p>Enseña narrativa visual, viñetas, bocetos de personajes y creación de historias.</p>
+          </article>
+        </div>
+      </section>
+      <!-- Compromiso -->
+      <section class="tarjeta">
+        <h2>Valores y Compromiso con las Familias</h2>
+        <div class="rejilla tres">
+          <article class="tarjeta">
+            <span class="icono-caja azul"><span class="icono" aria-hidden="true">child_care</span></span>
+            <h3>Certificado 6 a 12 años</h3>
+            <p>Contenido calibrado para el desarrollo motriz y cognitivo.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono-caja turquesa"><span class="icono" aria-hidden="true">family_restroom</span></span>
+            <h3>Acompañamiento a padres</h3>
+            <p>Guías para dialogar sobre las obras creadas.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono-caja rosa"><span class="icono" aria-hidden="true">sentiment_very_satisfied</span></span>
+            <h3>Pedagogía positiva</h3>
+            <p>Autonomía, resiliencia y descubrimiento sin calificaciones numéricas.</p>
+          </article>
+        </div>
+      </section>
+      <section class="tarjeta centrado llamada">
+        <h2>¿Listos para comenzar la aventura artística?</h2>
+        <p>Explora nuestro catálogo o contacta con el equipo docente.</p>
+        <div class="acciones">
+          <a class="boton rosa" href="cursos.html">Ver nuestros cursos →</a>
+          <a class="boton borde" href="contacto.html">Hablar con el equipo pedagógico</a>
+        </div>
+      </section>
+    </main>
+    <!-- Pie de página -->
+    <footer class="pie">
+      <div class="contenedor barra-pie">
+        <div>
+          <a class="marca" href="index.html"><img src="img/logo-aula.webp" alt="Aula Creativa" width="900" height="225"></a>
+          <p>© 2025 Aula Creativa. Prototipo académico de aprendizaje artístico infantil.</p>
+        </div>
+        <nav aria-label="Enlaces del pie">
+          <a href="cursos.html">Cursos</a>
+          <a href="nosotros.html">Sobre nosotros</a>
+          <a href="contacto.html#preguntas">Preguntas frecuentes</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle del curso | Aula Creativa</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/detalle-curso.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/detalle-curso.js" defer></script>
+  </head>
+  <body>
+    <!-- Navegación -->
+    <header class="cabecera">
+      <div class="contenedor barra">
+        <a class="marca" href="index.html"><img src="img/logo-aula.webp" alt="Aula Creativa" width="900" height="225"></a>
+        <button class="menu-movil" type="button" aria-label="Abrir navegación" aria-expanded="false" aria-controls="navegacion"><span class="icono" aria-hidden="true">menu</span></button>
+        <nav id="navegacion" aria-label="Navegación principal">
+          <a href="index.html">Inicio</a>
+          <a href="cursos.html" aria-current="page">Cursos</a>
+          <a href="nosotros.html">Sobre nosotros</a>
+          <a href="contacto.html">Contacto</a>
+          <a class="familias-movil" href="index.html#zona-familias">Zona Familias</a>
+        </nav>
+        <div class="acciones-cabecera">
+          <a class="carrito-icono" href="carrito.html" aria-label="Carrito de compras"><span class="icono" aria-hidden="true">shopping_bag</span> <span data-cart-count>2</span></a>
+          <a class="familias" href="index.html#zona-familias"><span class="icono" aria-hidden="true">lock</span> Zona Familias</a>
+          <a class="boton morado" href="index.html">Mi Aula Virtual</a>
+        </div>
+      </div>
+    </header>
+    <main class="contenedor contenido">
+      <p id="aviso" class="aviso" role="status" aria-live="polite"></p>
+      <!-- Presentación del curso -->
+      <p class="migas"><a href="index.html">Inicio</a> / <a href="cursos.html">Cursos</a> / Dibujo creativo</p>
+      <section class="dos-columnas detalle-layout">
+        <div class="columna">
+          <div class="etiquetas">
+            <span class="etiqueta morado">Dibujo creativo</span>
+            <span class="etiqueta amarillo">Edad: 6 a 9 años</span>
+            <span class="etiqueta turquesa">Principiante</span>
+          </div>
+          <h1>Laboratorio de Monstruos: Dibujo creativo desde cero</h1>
+          <p>Aprende a transformar formas geométricas básicas en simpáticos personajes, texturas divertidas y mundos imaginarios sin miedo al papel en blanco. Una experiencia sensorial y motivadora para ganar soltura motriz.</p>
+          <p class="dato">★ 4.9 · 120 valoraciones de familias</p>
+          <article class="tarjeta docente">
+            <img src="img/retrato-profesional-y-muy-sonriente-de-una-a0d53d.jpg" alt="Rosa Del Monte" loading="lazy">
+            <div>
+              <h2>Prof. Rosa Del Monte</h2>
+              <p>Ilustradora infantil, educadora artística y madre.</p>
+            </div>
+          </article>
+          <div class="rejilla dos">
+            <article class="tarjeta">
+              <span class="icono-caja azul"><span class="icono" aria-hidden="true">play_circle</span></span>
+              <h3>8 videolecciones</h3>
+              <p>1h 45m de duración total</p>
+            </article>
+            <article class="tarjeta">
+              <span class="icono-caja amarillo"><span class="icono" aria-hidden="true">self_improvement</span></span>
+              <h3>Pausas didácticas</h3>
+              <p>Reflexión y juego consciente</p>
+            </article>
+            <article class="tarjeta">
+              <span class="icono-caja turquesa"><span class="icono" aria-hidden="true">draw</span></span>
+              <h3>Material doméstico</h3>
+              <p>Fácil de tener en casa</p>
+            </article>
+            <article class="tarjeta">
+              <span class="icono-caja morado"><span class="icono" aria-hidden="true">all_inclusive</span></span>
+              <h3>Acceso ilimitado</h3>
+              <p>A su ritmo, para siempre</p>
+            </article>
+          </div>
+        </div>
+        <aside class="tarjeta compra">
+          <img src="img/dibujo-monstruos.webp" alt="Dibujos de monstruos de colores sobre papel" loading="lazy">
+          <span class="etiqueta amarillo">Clase 1 gratuita de prueba</span>
+          <p class="precio">29 € <del>45 €</del></p>
+          <p>Pago único sin suscripción</p>
+          <a class="boton rosa" href="carrito.html" data-inscribir>Inscribirme al curso 🎒</a>
+          <button type="button" class="boton borde" data-abrir-clase>Ver clase de muestra gratis</button>
+          <p class="panel-suave">Entorno sin publicidad. Prototipo de compra sin pagos reales.</p>
+          <ul>
+            <li>Certificado creativo</li>
+            <li>Plantillas imprimibles</li>
+            <li>Actividades para compartir dibujos</li>
+          </ul>
+        </aside>
+      </section>
+      <!-- Objetivos pedagógicos -->
+      <section>
+        <h2>¿Qué aprenderá tu peque en este curso?</h2>
+        <p>Cuatro pilares para potenciar su expresión individual mientras disfruta y experimenta.</p>
+        <div class="rejilla cuatro">
+          <article class="tarjeta">
+            <span class="icono-caja morado"><span class="icono" aria-hidden="true">shapes</span></span>
+            <h3>Geometría lúdica</h3>
+            <p>Aprenderán a deconstruir la realidad utilizando círculos, triángulos y cuadrados traviesos como esqueletos de sus monstruos.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono-caja morado"><span class="icono" aria-hidden="true">sentiment_satisfied</span></span>
+            <h3>Expresión y emociones</h3>
+            <p>Descubrirán cómo ojos curiosos, cejas arqueadas y bocas risueñas transmiten sorpresa, timidez, valentía y alegría en el papel.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono-caja morado"><span class="icono" aria-hidden="true">texture</span></span>
+            <h3>Sombreado y texturas</h3>
+            <p>Técnicas sencillas con lápiz y ceras para crear pelaje suave, escamas brillantes y lunares esponjosos sin ensuciarse.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono-caja morado"><span class="icono" aria-hidden="true">psychology_alt</span></span>
+            <h3>Autonomía y confianza</h3>
+            <p>Perder el miedo al error: transformar un "borrón" o línea torcida en una nueva idea cómica o una cola monstruosa inesperada.</p>
+          </article>
+        </div>
+      </section>
+      <!-- Materiales -->
+      <section class="tarjeta">
+        <h2>Materiales necesarios para el taller</h2>
+        <p>Herramientas cotidianas que seguro ya tienes en el cajón de casa.</p>
+        <div class="rejilla cinco materiales">
+          <article class="tarjeta material">
+            <strong>Lápiz grafito</strong>
+            <p>Dureza 2B o estándar HB</p>
+          </article>
+          <article class="tarjeta material">
+            <strong>Goma blanda</strong>
+            <p>Goma blanca que no rompa</p>
+          </article>
+          <article class="tarjeta material">
+            <strong>Hojas blancas A4</strong>
+            <p>Folios comunes de 80g a 120g</p>
+          </article>
+          <article class="tarjeta material">
+            <strong>Rotulador negro</strong>
+            <p>Punta media para entintar</p>
+          </article>
+          <article class="tarjeta material">
+            <strong>Ceras o lápices</strong>
+            <p>Caja básica de 12 colores</p>
+          </article>
+        </div>
+      </section>
+      <!-- Lecciones: cada li representa una lección -->
+      <section class="tarjeta">
+        <h2>Temario paso a paso</h2>
+        <p>8 lecciones en vídeo · 1 h 45 min en total</p>
+        <ol class="lecciones">
+          <li>
+            <span class="numero">1</span>
+            <div>
+              <h3>Bienvenida al Laboratorio y la magia de las formas</h3>
+              <p>Calentamiento de muñeca, perder el miedo a la hoja y juegos de garabatos.</p>
+            </div>
+            <span class="duracion">Muestra · 24 s</span>
+            <button type="button" class="boton azul" data-abrir-clase>Reproducir</button>
+          </li>
+          <li>
+            <span class="numero">2</span>
+            <div>
+              <h3>Círculos redondos: Creando a 'Pelotín' el monstruo saltarín</h3>
+              <p>Cómo una esfera simple se transforma en un amigo con tres ojos y patitas cortas.</p>
+            </div>
+            <span class="duracion">14:15 min</span>
+            <span aria-label="Lección bloqueada"><span class="icono" aria-hidden="true">lock</span></span>
+          </li>
+          <li>
+            <span class="numero">3</span>
+            <div>
+              <h3>Triángulos traviesos: Cuernos, picos y alas voladoras</h3>
+              <p>Líneas rectas con carácter para monstruos veloces de las nubes.</p>
+            </div>
+            <span class="duracion">11:50 min</span>
+            <span aria-label="Lección bloqueada"><span class="icono" aria-hidden="true">lock</span></span>
+          </li>
+          <li>
+            <span class="numero">4</span>
+            <div>
+              <h3>Emociones monstruitas: Ojos saltones y sonrisas divertidas</h3>
+              <p>Diferencia entre caras gruñonas, despistadas y muertas de risa.</p>
+            </div>
+            <span class="duracion">15:10 min</span>
+            <span aria-label="Lección bloqueada"><span class="icono" aria-hidden="true">lock</span></span>
+          </li>
+          <li>
+            <span class="numero">5</span>
+            <div>
+              <h3>Texturas táctiles: ¡Pelo suave versus escamas rugosas!</h3>
+              <p>Técnicas de trazo repetitivo para crear sensaciones al tacto.</p>
+            </div>
+            <span class="duracion">13:40 min</span>
+            <span aria-label="Lección bloqueada"><span class="icono" aria-hidden="true">lock</span></span>
+          </li>
+          <li>
+            <span class="numero">6</span>
+            <div>
+              <h3>El hábitat monstruoso: ¿Dónde duerme tu nuevo personaje?</h3>
+              <p>Dibujando fondos sencillos: cuevas de queso, bosques de espagueti o planetas.</p>
+            </div>
+            <span class="duracion">12:05 min</span>
+            <span aria-label="Lección bloqueada"><span class="icono" aria-hidden="true">lock</span></span>
+          </li>
+          <li>
+            <span class="numero">7</span>
+            <div>
+              <h3>Explosión de color y entintado final seguro</h3>
+              <p>Cómo repasar con rotulador negro y rellenar con contrastes alegres.</p>
+            </div>
+            <span class="duracion">16:20 min</span>
+            <span aria-label="Lección bloqueada"><span class="icono" aria-hidden="true">lock</span></span>
+          </li>
+          <li>
+            <span class="numero">8</span>
+            <div>
+              <h3>Gran galería familiar y entrega de la Medalla de Monstruólogo</h3>
+              <p>Firma de la obra de arte y pautas para seguir dibujando libremente.</p>
+            </div>
+            <span class="duracion">10:00 min</span>
+            <span aria-label="Lección bloqueada"><span class="icono" aria-hidden="true">lock</span></span>
+          </li>
+        </ol>
+      </section>
+      <!-- Docente -->
+      <section class="tarjeta presentacion-docente">
+        <img src="img/ilustradora-pedagogica-en-su-estudio-lumin-653891.jpg" alt="Ilustradora en su estudio" loading="lazy">
+        <div>
+          <h2>Conoce a Rosa Del Monte</h2>
+          <p>Ilustradora de más de 15 álbumes infantiles y formadora de arte para la infancia.</p>
+          <blockquote>«Mi objetivo no es que los niños dibujen de forma perfecta o hiperrealista, sino que descubran el dibujo como un refugio de calma, juego y autoexpresión».</blockquote>
+          <p class="dato">+3.400 alumnos guiados · 12 años en talleres · 4.9 / 5</p>
+        </div>
+      </section>
+      <!-- Opiniones de ejemplo -->
+      <section>
+        <h2>Lo que cuentan las familias</h2>
+        <p>Testimonios de ejemplo del prototipo.</p>
+        <div class="rejilla tres">
+          <article class="tarjeta">
+            <p class="estrellas">★★★★★</p>
+            <p>«Rosa explica las cosas con tanta paciencia que en dos tardes llenó el frigorífico de monstruos simpáticos».</p>
+            <strong>Carolina Rivas</strong>
+          </article>
+          <article class="tarjeta">
+            <p class="estrellas">★★★★★</p>
+            <p>«Nos encanta que no haya publicidad. Los vídeos tienen pausas perfectas».</p>
+            <strong>Javier Moreno</strong>
+          </article>
+          <article class="tarjeta">
+            <p class="estrellas">★★★★★</p>
+            <p>«Poder repetir las clases cuando quieran y sin prisas es un alivio».</p>
+            <strong>Elena Larrazábal</strong>
+          </article>
+        </div>
+      </section>
+      <!-- Cursos recomendados -->
+      <section>
+        <div class="fila">
+          <h2>Otros cursos que les fascinan</h2>
+          <a class="enlace" href="cursos.html">Ver catálogo completo →</a>
+        </div>
+        <div class="rejilla tres">
+          <article class="tarjeta tarjeta-curso">
+            <img src="img/acuarela-marina.webp" alt="Niña pintando peces y animales marinos con acuarelas" loading="lazy">
+            <div class="interior">
+              <h3>Mundo Submarino: Acuarelas mágicas</h3>
+              <strong class="precio">26 €</strong>
+              <a class="boton borde" href="cursos.html">Ver curso</a>
+            </div>
+          </article>
+          <article class="tarjeta tarjeta-curso">
+            <img src="img/figuritas-infantiles-hechas-de-plastilina-b961f7.jpg" alt="Figuritas infantiles hechas de plastilina modelada en colores vivos como dinosaurios simpáticos y casitas sobre una mesa limpia de madera taller de arte" loading="lazy">
+            <div class="interior">
+              <h3>Esculturas de Plastilina sin fin</h3>
+              <strong class="precio">24 €</strong>
+              <a class="boton borde" href="cursos.html">Ver curso</a>
+            </div>
+          </article>
+          <article class="tarjeta tarjeta-curso">
+            <img src="img/reto-comic.webp" alt="Materiales y plantilla de viñetas para crear un cómic" loading="lazy">
+            <div class="interior">
+              <h3>Mi Primer Cómic: Viñetas y Aventuras</h3>
+              <strong class="precio">32 €</strong>
+              <a class="boton borde" href="cursos.html">Ver curso</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <!-- Clase de muestra: vídeo local de demostración -->
+    <dialog id="clase-muestra" class="dialogo-clase" aria-labelledby="titulo-clase">
+      <div class="fila">
+        <h2 id="titulo-clase">La magia de las formas</h2>
+        <button type="button" class="boton borde" id="cerrar-clase" aria-label="Cerrar clase de muestra">Cerrar ✕</button>
+      </div>
+      <p>Aprende a dibujar un monstruo con un círculo, unos triángulos y tu imaginación.</p>
+      <video controls playsinline preload="metadata" poster="img/dibujo-monstruos.webp">
+        <source src="video/clase-muestra.mp4" type="video/mp4">
+        Tu navegador no admite el vídeo. <a href="video/clase-muestra.mp4">Abrir clase de muestra</a>.
+      </video>
+      <p class="nota">Muestra ilustrada de 24 segundos, sin audio, creada para este prototipo.</p>
+      <details>
+        <summary>Instrucciones de la actividad</summary>
+        <ol><li>Dibuja un círculo grande para el cuerpo.</li><li>Añade dos triángulos para los cuernos.</li><li>Dibuja ojos, una sonrisa y unas patas.</li><li>Elige tus colores y ponle un nombre.</li></ol>
+      </details>
+    </dialog>
+    <!-- Pie de página -->
+    <footer class="pie">
+      <div class="contenedor barra-pie">
+        <div>
+          <a class="marca" href="index.html"><img src="img/logo-aula.webp" alt="Aula Creativa" width="900" height="225"></a>
+          <p>© 2025 Aula Creativa. Prototipo académico de aprendizaje artístico infantil.</p>
+        </div>
+        <nav aria-label="Enlaces del pie">
+          <a href="cursos.html">Cursos</a>
+          <a href="nosotros.html">Sobre nosotros</a>
+          <a href="contacto.html#preguntas">Preguntas frecuentes</a>
+          <a href="contacto.html">Contacto</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
