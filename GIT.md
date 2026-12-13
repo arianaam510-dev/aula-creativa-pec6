@@ -81,3 +81,4 @@ Son ejemplos de mensajes, no un historial de acciones realizadas.
 - Realizar commits frecuentes, pequeños y descriptivos.
 - Mantener independiente el repositorio del proyecto manual.
 - Publicar únicamente la versión estable y comprobada.
+El repositorio Git se inicializó nuevamente a partir de la versión revisada del proyecto, ya que las exportaciones ZIP no conservaron el historial anterior.
