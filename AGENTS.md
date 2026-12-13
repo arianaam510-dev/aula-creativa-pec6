@@ -4,7 +4,7 @@
 
 Aula Creativa es una plataforma educativa de artes plásticas para niños de 6 a 12 años y sus familias. La primera versión de su diseño y código se generó íntegramente con Google Stitch. La web forma parte de la PEC 6 y es independiente de GOLDEN, el proyecto manual.
 
-La exportación contiene seis pantallas: catálogo, detalle del curso, sobre nosotros, contacto, Mi Aula Virtual y carrito. La guía de diseño de alta fidelidad es `aula_creativa_identity/DESIGN.md` (Aula Creativa Identity). La referencia visual principal son las pantallas definitivas de Stitch: mantienen Poppins y los colores de la exportación. Consultar el diseño de Figma enlazado en README.md para revisar la referencia visual.
+La exportación contiene seis pantallas: catálogo, detalle del curso, sobre nosotros, contacto, Mi Aula Virtual y carrito. La guía de diseño de alta fidelidad es `identidad-visual/DESIGN.md` (Aula Creativa Identity). La referencia visual principal son las pantallas definitivas de Stitch: mantienen Poppins y los colores de la exportación. Consultar el diseño de Figma enlazado en README.md para revisar la referencia visual.
 
 ## Stack y restricciones
 

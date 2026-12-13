@@ -146,7 +146,7 @@ Esta experiencia me ha permitido entender que generar una web no es lo mismo que
 | `SKILLS.md` | Checklist de calidad y accesibilidad. |
 | `GIT.md` | Estrategia de ramas y commits. |
 | `COMO-EDITAR.md` | Guía para modificar la web. |
-| `aula_creativa_identity/DESIGN.md` | Guía de identidad original de Stitch. |
+| `identidad-visual/DESIGN.md` | Guía de identidad original de Stitch. |
 
 ## 11. Ejecución y enlaces
 
